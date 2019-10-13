@@ -1,1 +1,1 @@
-Welcome to the fox wiki!
+Home Home
